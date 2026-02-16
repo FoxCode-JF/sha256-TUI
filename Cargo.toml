@@ -6,4 +6,6 @@ edition = "2024"
 [dependencies]
 color-eyre = "0.6.5"
 crossterm = "0.29.0"
+hex = "0.4.3"
 ratatui = "0.30.0"
+ring = "0.17.14"
